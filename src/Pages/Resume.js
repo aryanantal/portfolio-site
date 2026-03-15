@@ -5,17 +5,15 @@ export default function Resume() {
     <div>
         <section className="banner_section_padding">
             <div className="md_wrapper">
-                <h1>An eye for code.</h1>
-                <h2>A mind for design.</h2>
-                <h4>
-                As a front-end developer, I bring ideas to life through responsive design, optimized performance,
-                and intuitive interfaces. I specialize in crafting modern web experiences using React, Tailwind, and CMS platforms like HubSpot and WordPress.
-                </h4>
-                <h4 className="spacing">
-                I build with purpose — delivering websites that are fast, scalable, and focused on user impact.
-                </h4>
+                <h1>I build platforms that drive revenue.</h1>
+                <h4>I am a Full Stack Engineer who speaks the language of business.
+                     While most developers stop at "it works," I focus on "it scales."</h4>
+                <h5>"My background spans building custom e-commerce engines from scratch using Next.js 
+                    and Node.js to architecting enterprise-grade themes on HubSpot CMS. Whether you need 
+                    a complex web app or a high-converting marketing site, I write clean, modular code 
+                    that loads fast."</h5>
                 <a
-                href="https://drive.google.com/file/d/1MZn-FpIObHsHLrdB8sUJX06H6xfAfKym/view?usp=sharing"
+                href="https://drive.google.com/file/d/1H9crBoHWFWySRgASzmO_xQ9U6JuFnbQd/view?usp=drivesdk"
                 download
                 className="cta_button"
                 >
@@ -28,65 +26,75 @@ export default function Resume() {
                 <div className="exp">
                     <h3 className="text-xl font-semibold mb-4">Experience</h3>
                     <div className="mb-6">
-                    <h4 className="font-bold">Freelance Front-End Developer</h4>
-                    <p className="text-sm text-gray-500">2024 — Present</p>
-                    <p>
-                        Built custom React portfolios, WordPress eCommerce stores, and interactive landing pages. Focused on clean UI,
-                        SEO, and performance optimization. Delivered websites for early-stage startups and service providers.
-                    </p>
+                    <h4 className="font-bold">Full Stack Engineer (Next.js & MERN) / EmpKhet Services Private Limited / Remote </h4>
+                    <p className="text-sm text-gray-500">July 2025 – Present</p>
+                    <p>Leading the end-to-end engineering of a Direct-to-Consumer (DTC) organic food platform, focusing on speed and conversion.</p>
+                    <ul>
+                        <li><strong>Architecture & Performance:</strong> Built a high-performance e-commerce architecture
+                         using Next.js (SSR), achieving a 98/100 Google PageSpeed score and reducing Time-to-Interactive 
+                         (TTI) by 40% compared to standard SPAs.</li>
+                        <li><strong>Backend Engineering:</strong> Developed a scalable REST API using Node.js and Express, 
+                        handling secure user authentication (JWT), product inventory management, and order processing.</li>
+                        <li><strong>Database Design:</strong> Designed optimized MongoDB schemas to manage complex product
+                         variants and customer data, ensuring sub-100ms query responses.</li>
+                        <li><strong>Conversion Optimization: </strong> Integrated custom cart functionality and secure
+                         payment gateways, resulting in a streamlined checkout flow and reduced cart abandonment.</li>
+                    </ul>
+                    <h4 className="font-bold">HubSpot Developer & Technical Consultant / Freelance / Self-Employed / Remote</h4>
+                    <p className="text-sm text-gray-500">Jan 2024 – Present </p>
+                    <p>Delivering enterprise-grade HubSpot solutions for global clients, focusing on scalability and editability.</p>
+                    <ul>
+                        <li><strong>Custom Theme Development:</strong> Developed 10+ custom HubSpot themes from scratch using 
+                        HubL and HTML5, ensuring 100% drag-and-drop flexibility for non-technical marketing teams.</li>
+                        <li><strong>Advanced Module Creation:</strong> Engineered complex, reusable modules (calculators,
+                         dynamic filtering, multi-step forms) that extended native HubSpot functionality to streamline 
+                         content updates.</li>
+                        <li><strong>Performance Optimization:</strong> Audited client sites and implemented code-splitting
+                         and asset optimization, increasing average session duration by 20% through improved Core Web Vitals.</li>
+                        <li><strong>Design to Code: </strong>Translated high-fidelity Figma designs into pixel-perfect, 
+                        responsive HubSpot templates with cross-browser compatibility.</li>
+                    </ul>
                     </div>
                     <div>
-                    <h4 className="font-bold">Front-End Developer</h4>
+                    <h4 className="font-bold">Front-End Developer / Palmspire Technologies (iOSYS Software India Pvt. Ltd) / Bijnor, India</h4>
                     <p className="text-sm text-gray-500">2022 — 2024</p>
-                    <p>
-                        Led front-end implementation on HubSpot CMS and WordPress, collaborating with designers and backend teams.
-                        Delivered pixel-perfect interfaces, maintained responsive layouts, and conducted cross-browser testing.
-                    </p>
-                    <p className="text-sm italic text-gray-600 mt-2">
-                        Skills: Responsive design, SEO optimization, custom themes, CMS integration, JavaScript, HubSpot modules, Tailwind, Git workflows
-                    </p>
+                    <ul>
+                        <li>Created over 30+ responsive website themes using HTML, CSS, and JavaScript, achieving a 25% improvement 
+                            in load times and mobile usability.</li>
+                        <li>Conducted technical SEO audits and implemented fixes like schema, meta tags, and speed optimizations, 
+                            leading to a 20% increase in organic traffic.</li>
+                        <li>Collaborated with UI/UX designers and marketing teams to build brand-aligned web assets, enhancing lead
+                             generation effectiveness.</li>
+                    </ul>
                     </div>
                 </div>
 
-                <div className="core">
-                    <h3 className="text-xl font-semibold mb-4">Core Skills</h3>
+                <hr className="mt-40 mb-40"></hr>
+                <div className="core mt-20">
+                    <h3 className="text-xl font-semibold mb-4">Frontend Engineering</h3>
                     <ul className="list-disc list-inside space-y-2">
-                    <li>React, Tailwind CSS, JavaScript</li>
-                    <li>HTML, CSS/SCSS, component-based architecture</li>
-                    <li>WordPress and HubSpot CMS development</li>
-                    <li>SEO, accessibility, and performance optimization</li>
-                    <li>jQuery, Git, prototyping, and testing</li>
+                    <li>Next.js, React.js, TypeScript, TypeScript, Tailwind CSS, JavaScript (ES6+), HTML5/CSS3</li>
                     </ul>
                 </div>
 
                 <div className="hard">
-                    <h3 className="text-xl font-semibold mb-4">Hard Skills</h3>
+                    <h3 className="text-xl font-semibold mb-4">Backend & Database</h3>
                     <ul className="list-disc list-inside space-y-2">
-                    <li>Semantic HTML, CSS architecture, and modular design</li>
-                    <li>JavaScript ES6+, DOM handling, async patterns</li>
-                    <li>Page speed optimization, Lighthouse audits</li>
-                    <li>HubSpot module + WordPress theme development</li>
-                    <li>Conversion tracking, mobile-first workflows</li>
+                    <li>Node.js, Express.js, MongoDB, RESTful APIs, JWT Authentication, Server-Side Rendering (SSR)</li>
                     </ul>
                 </div>
 
                 <div className="soft">
-                    <h3 className="text-xl font-semibold mb-4">Soft Skills</h3>
+                    <h3 className="text-xl font-semibold mb-4">HubSpot & CMS</h3>
                     <ul className="list-disc list-inside space-y-2">
-                    <li>Clear communication and remote collaboration</li>
-                    <li>Startup mindset and fast problem-solving</li>
-                    <li>Clean code habits and reusable components</li>
-                    <li>UI/UX attention to detail</li>
-                    <li>Quick learner, self-motivated developer</li>
+                    <li>HubL, Custom Theme Development, HubSpot CRM API, Drag-and-Drop Modules, Pixel-Perfect Figma to HubSpot</li>
                     </ul>
                 </div>
 
                 <div className="int">
-                    <h3 className="text-xl font-semibold mb-4">Interests</h3>
+                    <h3 className="text-xl font-semibold mb-4">Tools & Performance</h3>
                     <ul className="list-disc list-inside space-y-2">
-                    <li>Experimenting with front-end tools and frameworks</li>
-                    <li>Creative cooking</li>
-                    <li>Exploring history, tech, and travel destinations</li>
+                    <li>Git/GitHub, Figma (UI Design, Google, Core Web Vitals Optimization, Postman</li>
                     </ul>
                 </div>
             </div>
@@ -99,7 +107,7 @@ export default function Resume() {
                 <a href="/projects" className="cta_button White">
                     Explore more
                 </a>
-                <a href="https://drive.google.com/file/d/1MZn-FpIObHsHLrdB8sUJX06H6xfAfKym/view?usp=sharing" className="cta_button white border">
+                <a href="https://drive.google.com/file/d/1H9crBoHWFWySRgASzmO_xQ9U6JuFnbQd/view?usp=drivesdk" className="cta_button white border">
                     Download resume
                 </a>
                 </div>

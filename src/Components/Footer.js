@@ -39,7 +39,7 @@ function Footer() {
         <div className="bottom_bar mt-6 pt-4 border-t text-sm">
           <p>
             Want to contact me?{' '}
-            <a href="https://drive.google.com/file/d/1MZn-FpIObHsHLrdB8sUJX06H6xfAfKym/view?usp=sharing" download className="text-blue-600 underline">
+            <a href="https://drive.google.com/file/d/1H9crBoHWFWySRgASzmO_xQ9U6JuFnbQd/view?usp=drivesdk" download className="text-blue-600 underline">
               Download my resume.
             </a>
           </p>
